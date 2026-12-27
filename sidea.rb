@@ -5,23 +5,23 @@
 class Sidea < Formula
   desc "A cassette for your Spotify, in the terminal"
   homepage "https://github.com/ericonyourphone/sidea"
-  version "0.1.1"
+  version "0.1.2"
   license "GPL-3.0-only"
 
   depends_on "librespot"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ericonyourphone/sidea/releases/download/v0.1.1/sidea_0.1.1_darwin_amd64.tar.gz"
-      sha256 "66cb39f05212e33cb14030ebb625d5cd78ead6668885574fe904eaea0605e993"
+      url "https://github.com/ericonyourphone/sidea/releases/download/v0.1.2/sidea_0.1.2_darwin_amd64.tar.gz"
+      sha256 "7e160b980e840cd4215f85fc7a5a34b80d830326c01e17913b79171df2ec2bea"
 
       define_method(:install) do
         bin.install "sidea"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ericonyourphone/sidea/releases/download/v0.1.1/sidea_0.1.1_darwin_arm64.tar.gz"
-      sha256 "33fd7a5399c083433afa8e24ac5e5bf817e56f17e1ce7c1a63a45b183aea2d1d"
+      url "https://github.com/ericonyourphone/sidea/releases/download/v0.1.2/sidea_0.1.2_darwin_arm64.tar.gz"
+      sha256 "5ab0811554ad5783a0eea5c8b9ab43f94986de2da96f43e47b4f3bbf0cb7968b"
 
       define_method(:install) do
         bin.install "sidea"
@@ -31,15 +31,15 @@ class Sidea < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ericonyourphone/sidea/releases/download/v0.1.1/sidea_0.1.1_linux_amd64.tar.gz"
-      sha256 "82215ebbb20f46af9161038519196e28abefd7cd2e8d05e0f02bc27ba50789f1"
+      url "https://github.com/ericonyourphone/sidea/releases/download/v0.1.2/sidea_0.1.2_linux_amd64.tar.gz"
+      sha256 "0818c54cc2f972dd4f79f8173caa589b0f49a612d34113a51639f8448e2723ba"
       define_method(:install) do
         bin.install "sidea"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ericonyourphone/sidea/releases/download/v0.1.1/sidea_0.1.1_linux_arm64.tar.gz"
-      sha256 "f5598af83a5f0643d649464666e3fbe218ca7584b52bf50eae120d79b67ec0c5"
+      url "https://github.com/ericonyourphone/sidea/releases/download/v0.1.2/sidea_0.1.2_linux_arm64.tar.gz"
+      sha256 "dde230bd5e7887c9f668ce06a5fbca6af5fa0a660bf5711b552ac39525f00604"
       define_method(:install) do
         bin.install "sidea"
       end
